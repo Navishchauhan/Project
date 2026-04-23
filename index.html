@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Pages That Found You</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="scene">
+  <div class="book" id="book">
+
+    <div class="cover front" onclick="openBook()">
+      <h1>The Pages<br>That Found You</h1>
+    </div>
+
+    <div class="page" id="page1">
+      <div class="content">
+        <p>
+          Tanu,<br><br>
+          on a day meant for books and roses,<br>
+          I thought of you.<br><br>
+          — Navish
+        </p>
+        <img src="assets/rose.png" class="rose">
+        <button onclick="flipToLibrary()">Turn Over</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div id="library" class="hidden">
+  <h2>Your Little Library</h2>
+
+  <div class="grid">
+    <div class="bookCard">
+      <img src="assets/book1.jpg">
+      <img src="assets/bouquet1.png" class="bouquet">
+      <button onclick="downloadBook('assets/book1.pdf')">Read</button>
+    </div>
+
+    <div class="bookCard">
+      <img src="assets/book2.jpg">
+      <img src="assets/bouquet1.png" class="bouquet">
+      <button onclick="downloadBook('assets/book2.pdf')">Read</button>
+    </div>
+
+    <div class="bookCard">
+      <img src="assets/book3.jpg">
+      <img src="assets/bouquet1.png" class="bouquet">
+      <button onclick="downloadBook('assets/book3.pdf')">Read</button>
+    </div>
+
+    <div class="bookCard">
+      <img src="assets/book4.jpg">
+      <img src="assets/bouquet1.png" class="bouquet">
+      <button onclick="downloadBook('assets/book4.pdf')">Read</button>
+    </div>
+
+    <div class="bookCard">
+      <img src="assets/book5.jpg">
+      <img src="assets/bouquet1.png" class="bouquet">
+      <button onclick="downloadBook('assets/book5.pdf')">Read</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
